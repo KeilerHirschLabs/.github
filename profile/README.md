@@ -35,7 +35,7 @@ Focused, evidence-backed contributions are welcome where individual projects acc
 
 - [GitHub Discussions](https://github.com/KeilerHirschLabs/.github/discussions) — cross-project questions, ideas and announcements.
 - [MAYHEM Club on Reddit](https://www.reddit.com/r/MAYHEMClub/) — informal exchange with developers and creators.
-- **Discord:** A central KeilerHirsch Labs community hub is planned; an official invitation link will be published when available.
+- **Discord:** [Join KeilerHirsch Labs](https://discord.gg/EvejKWc5JW) for community discussion, setup help and project exchange.
 
 ## Deutsch
 
